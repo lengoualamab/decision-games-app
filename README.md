@@ -1,32 +1,95 @@
-# React + TypeScript + Vite
+# 🎮 What Are We Doing? - Decision Games App
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+> Can't decide? Let the game handle it 😎
 
-Currently, two official plugins are available:
+Une application web de mini-jeux interactifs et animés pour prendre des décisions en groupe de façon fun et aléatoire.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🕹️ Fonctionnalités
 
-## React Compiler
+- **Pick Activity** - Choisis une activité parmi plusieurs options avec animation
+- **Who Chooses** - Désigne aléatoirement un joueur parmi le groupe
+- **Spin Wheel** - Roue de la fortune personnalisable
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### Mini-jeux disponibles
+- 🥊 Box Fight
+- 🚗 Car Race
+- 🪙 Coin Flip
+- 💃 Dance Battle
+- 🍀 Lucky Picker
+- 🏃 Running Race
 
-## Expanding the Oxlint configuration
+## 🛠️ Stack technique
 
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `oxlint-tsgolint` and editing `.oxlintrc.json`:
+- **React 19** + TypeScript
+- **Vite 8**
+- **Tailwind CSS 4**
+- **Framer Motion** + **GSAP** (animations)
+- **Lottie React** (animations vectorielles)
+- **canvas-confetti** (effets de célébration)
+- **react-icons**
 
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
+## 🚀 Lancer le projet
+
+```bash
+npm install
+npm run dev
 ```
 
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+Ouvre [http://localhost:5173](http://localhost:5173) dans ton navigateur.
+
+## 📦 Scripts disponibles
+
+| Commande | Description |
+|---|---|
+| `npm run dev` | Démarrage en développement avec HMR |
+| `npm run build` | Build de production |
+| `npm run preview` | Prévisualiser le build de production |
+| `npm run lint` | Linter le code avec oxlint |
+
+## 📁 Structure du projet
+src/
+
+├── components/
+
+│   ├── games/          # Mini-jeux (BoxFight, CarRace, CoinFlip...)
+
+│   ├── AnimatedButton.tsx
+
+│   ├── Avatar.tsx
+
+│   ├── GlassCard.tsx
+
+│   └── ParticleBackground.tsx
+
+├── context/
+
+│   └── GameContext.tsx  # État global de l'app
+
+├── hooks/
+
+│   ├── useSecureRandom.ts
+
+│   └── useSound.ts
+
+├── pages/
+
+│   ├── Home.tsx
+
+│   ├── PickActivityGame.tsx
+
+│   ├── SpinWheelGame.tsx
+
+│   └── WhoChoosesGame.tsx
+
+└── utils/
+
+└── confetti.ts
+
+## 👥 Équipe
+
+- **Janvier LENGOUALAMA** - Étudiant en IA & Data Science @ aivancity Paris-Cachan
+- **Abdel Raim NSANGOU** - Étudiant en IA & Data Science @ aivancity Paris-Cachan
+
+## 📄 Licence
+
+MIT
